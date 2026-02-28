@@ -40,5 +40,5 @@ GitHub Actions | Modular Architecture
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/your-link
+- LinkedIn: https://www.linkedin.com/in/krishnanampally/
 - Email: krishnanampally2@gmail.com
